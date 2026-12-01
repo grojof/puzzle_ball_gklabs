@@ -11,13 +11,13 @@ dependencies:
   app_ui:
     path: packages/app_ui
   audioplayers: ^6.8.1
-  bloc: ^9.2.1
+  bloc: ^9.2.2
   equatable: ^3.0.0
   flame: ^1.38.2
   flame_forge2d: ^0.20.0
   flutter:
     sdk: flutter
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.2
   flutter_localizations:
     sdk: flutter
   go_router: ^18.1.0
@@ -35,10 +35,10 @@ dependencies:
   shared_preferences: ^2.5.6
 
 dev_dependencies:
-  bloc_lint: ^0.4.3
-  bloc_test: ^10.0.0
-  bloc_tools: ^0.1.0-dev.25
-  build_runner: ^2.16.1
+  bloc_lint: ^0.4.4
+  bloc_test: ^10.0.1
+  bloc_tools: ^0.1.0-dev.26
+  build_runner: ^2.16.2
   flame_test: ^2.3.1
   flutter_gen_runner: ^5.15.0
   flutter_launcher_icons: ^0.14.4
